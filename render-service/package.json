@@ -10,7 +10,7 @@
     "start": "node dist/server.js"
   },
   "dependencies": {
-    "@remotion/bundler": "^4.0.545",
+    "@remotion/bundler": "^4.0.551",
     "@remotion/renderer": "^4.0.0",
     "express": "^4.22.3",
     "remotion": "^4.0.0",
